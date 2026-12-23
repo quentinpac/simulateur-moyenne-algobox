@@ -1,8 +1,8 @@
-\# Simulateur de moyenne pondérée
+# Simulateur de moyenne pondérée
 
 
 
-\## Contexte
+## Contexte
 
 
 
@@ -14,53 +14,42 @@ Le programme est développé avec AlgoBox. Il permet à un étudiant de calculer
 
 
 
-\## Objectifs
+## Objectifs
 
 
 
-\- Calculer une moyenne à partir de plusieurs notes et de leurs coefficients.
-
-\- Vérifier la validité des données saisies.
-
-\- Déterminer la note nécessaire à la prochaine évaluation.
-
-\- Indiquer si l'objectif est déjà atteint, atteignable ou impossible avec une seule évaluation.
+* Calculer une moyenne à partir de plusieurs notes et de leurs coefficients.
+* Vérifier la validité des données saisies.
+* Déterminer la note nécessaire à la prochaine évaluation.
+* Indiquer si l'objectif est déjà atteint, atteignable ou impossible avec une seule évaluation.
 
 
 
-\## Fonctionnalités
+## Fonctionnalités
 
 
 
-\- Saisie de 1 à 10 notes.
-
-\- Vérification que chaque note est comprise entre 0 et 20.
-
-\- Vérification que chaque coefficient est strictement positif.
-
-\- Calcul de la moyenne pondérée.
-
-\- Saisie d'une moyenne cible comprise entre 0 et 20.
-
-\- Calcul de la note nécessaire à la prochaine évaluation selon son coefficient.
-
-\- Affichage d'un résultat indiquant si l'objectif est déjà atteint, atteignable ou impossible avec une seule évaluation.
+* Saisie de 1 à 10 notes.
+* Vérification que chaque note est comprise entre 0 et 20.
+* Vérification que chaque coefficient est strictement positif.
+* Calcul de la moyenne pondérée.
+* Saisie d'une moyenne cible comprise entre 0 et 20.
+* Calcul de la note nécessaire à la prochaine évaluation selon son coefficient.
+* Affichage d'un résultat indiquant si l'objectif est déjà atteint, atteignable ou impossible avec une seule évaluation.
 
 
 
-\## Technologies utilisées
+## Technologies utilisées
 
 
 
-\- \*\*AlgoBox\*\* : création et exécution de l'algorithme.
-
-\- \*\*Git\*\* : suivi des versions et historique des modifications.
-
-\- \*\*GitHub\*\* : hébergement du dépôt et partage du projet.
+* **AlgoBox** : création et exécution de l'algorithme.
+* **Git** : suivi des versions et historique des modifications.
+* **GitHub** : hébergement du dépôt et partage du projet.
 
 
 
-\## Organisation du dépôt
+## Organisation du dépôt
 
 
 
@@ -74,7 +63,7 @@ simulateur-moyenne-algobox/
 
 ├── src/
 
-│   └── simulateur\_moyenne.algo
+│   └── simulateur\_moyenne.alg
 
 ├── .gitignore
 
@@ -84,27 +73,21 @@ simulateur-moyenne-algobox/
 
 
 
-\## Exécution du programme
+## Exécution du programme
 
 
 
-1\. Télécharger ou cloner le dépôt GitHub.
-
-2\. Ouvrir AlgoBox.
-
-3\. Ouvrir le fichier `src/simulateur\_moyenne.algo` avec AlgoBox.
-
-4\. Lancer l'algorithme avec la commande d'exécution d'AlgoBox.
-
-5\. Saisir le nombre de notes, puis chaque note et son coefficient.
-
-6\. Saisir la moyenne cible et le coefficient de la prochaine évaluation.
-
-7\. Lire la moyenne actuelle et le résultat du calcul.
+1. Télécharger ou cloner le dépôt GitHub.
+2. Ouvrir AlgoBox.
+3. Ouvrir le fichier src/simulateur\_moyenne.alg avec AlgoBox.
+4. Lancer l'algorithme avec la commande d'exécution d'AlgoBox.
+5. Saisir le nombre de notes, puis chaque note et son coefficient.
+6. Saisir la moyenne cible et le coefficient de la prochaine évaluation.
+7. Lire la moyenne actuelle et le résultat du calcul.
 
 
 
-\## Formules utilisées
+## Formules utilisées
 
 
 
@@ -114,11 +97,7 @@ La moyenne pondérée actuelle est calculée avec :
 
 $$
 
-\\text{Moyenne} =
-
-\\frac{\\sum (\\text{note} \\times \\text{coefficient})}
-
-{\\sum \\text{coefficients}}
+Moyenne = somme(note × coefficient) / somme(coefficients)
 
 $$
 
@@ -130,17 +109,7 @@ La note nécessaire à la prochaine évaluation est calculée avec :
 
 $$
 
-\\text{Note nécessaire} =
-
-\\frac{
-
-\\text{objectif} \\times (\\text{somme des coefficients} + \\text{coefficient prochain}) - \\text{somme pondérée}
-
-}{
-
-\\text{coefficient prochain}
-
-}
+Note nécessaire = \[objectif × (somme des coefficients + coefficient prochain) − somme pondérée] / coefficient prochain
 
 $$
 
@@ -154,7 +123,7 @@ Si la note nécessaire dépasse 20/20, il indique que l'objectif est impossible 
 
 
 
-\## Tests
+## Tests
 
 
 
@@ -162,33 +131,28 @@ Le programme a été vérifié avec plusieurs cas de test, notamment :
 
 
 
-\- Calcul d'une moyenne pondérée.
-
-\- Saisie d'une note invalide.
-
-\- Saisie d'un coefficient invalide.
-
-\- Objectif déjà atteint.
-
-\- Objectif atteignable.
-
-\- Objectif impossible avec une seule évaluation.
+* Calcul d'une moyenne pondérée.
+* Saisie d'une note invalide.
+* Saisie d'un coefficient invalide.
+* Objectif déjà atteint.
+* Objectif atteignable.
+* Objectif impossible avec une seule évaluation.
 
 
 
-Les captures correspondantes sont regroupées dans le dossier `captures/`.
+Les captures correspondantes sont regroupées dans le dossier captures/.
 
 
 
-\## Dépôt GitHub
+## Dépôt GitHub
 
 
 
-\[Accéder au dépôt GitHub](https://github.com/quentinpac/simulateur-moyenne-algobox)
+Depot GitHub : https://github.com/quentinpac/simulateur-moyenne-algobox
 
 
 
-\## Auteur
+## Auteur
 
 
 
