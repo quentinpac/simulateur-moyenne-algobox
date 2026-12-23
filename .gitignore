@@ -1,0 +1,8 @@
+# Fichiers temporaires
+*.tmp
+*.bak
+*~
+
+# Fichiers temporaires Windows
+Thumbs.db
+Desktop.ini
