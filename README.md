@@ -63,7 +63,7 @@ simulateur-moyenne-algobox/
 
 ├── src/
 
-│   └── simulateur\_moyenne.alg
+│   └── simulateur_moyenne.alg
 
 ├── .gitignore
 
@@ -79,7 +79,7 @@ simulateur-moyenne-algobox/
 
 1. Télécharger ou cloner le dépôt GitHub.
 2. Ouvrir AlgoBox.
-3. Ouvrir le fichier src/simulateur\_moyenne.alg avec AlgoBox.
+3. Ouvrir le fichier src/simulateur_moyenne.alg avec AlgoBox.
 4. Lancer l'algorithme avec la commande d'exécution d'AlgoBox.
 5. Saisir le nombre de notes, puis chaque note et son coefficient.
 6. Saisir la moyenne cible et le coefficient de la prochaine évaluation.
